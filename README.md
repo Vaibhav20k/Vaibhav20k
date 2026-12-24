@@ -1,331 +1,39 @@
-<div align="center">
+<img src="assets/banner.svg" alt="Vaibhav Kandpal, machine learning engineer in Delhi" width="100%">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=20&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=900&lines=Vaibhav+Kandpal;Building+production-grade+AI+Systems.;Full+Stack+%C2%B7+AI%2FML+%C2%B7+Distributed+Systems;Real-Time+Fraud+Detection+%C2%B7+LLM+Engineering;Always+learning.+Always+building.)](https://git.io/typing-svg)
+CS undergrad at ADGIPS (GGSIPU), class of 2028, and AI Engineering Intern at Magppie and Sunrooof.
+I like pipelines, latency, leakage, and finding out why it broke.
 
-<br/>
+[Portfolio](https://vaibhavos.indevs.in) · [Blog](https://blog.vaibhavos.indevs.in) · [LinkedIn](https://www.linkedin.com/in/vaibhav-kandpal/) · [Email](mailto:vkpal2006@gmail.com)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Vaibhav20k&label=views&color=F97316&style=flat-square)](https://github.com/Vaibhav20k)
-[![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVaibhav20k&query=%24.public_repos&suffix=%2B+repos&label=&style=flat-square&color=161616&labelColor=161616&logo=github&logoColor=F97316)](https://github.com/Vaibhav20k?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/Vaibhav20k?label=followers&style=flat-square&color=161616&labelColor=161616&logo=github&logoColor=F97316)](https://github.com/Vaibhav20k?tab=followers)
+## Problems I have worked on
 
-</div>
+<p>
+<a href="https://github.com/Vaibhav20k/DualSentry-model"><img src="assets/dualsentry.svg" width="49%" alt="DualSentry: real-time payment fraud detection"></a>
+<a href="https://github.com/Vaibhav20k/RCAI"><img src="assets/rcai.svg" width="49%" alt="RCAI: root cause analysis agent"></a>
+<a href="https://github.com/Vaibhav20k/RoomForm"><img src="assets/roomform.svg" width="49%" alt="Roomform: LiDAR and ARCore room capture"></a>
+<a href="https://github.com/Vaibhav20k/RACE--Revenue-Adaptive-Control-Engine"><img src="assets/race.svg" width="49%" alt="RACE: failed payment recovery engine"></a>
+<a href="https://github.com/Vaibhav20k/BehaviourIQ"><img src="assets/behaviouriq.svg" width="99%" alt="BehaviourIQ: local graph anomaly detection"></a>
+</p>
 
-<br/>
+## Competitions
 
----
+<img src="assets/competitions.svg" width="100%" alt="Winner, Elastic × Google Cloud and Paytm GenAI (team wins). Finalist, NASA Space Apps. Amazon ML Challenge 2026.">
 
-<table>
-<tr>
+## Stack
 
-<td width="55%" valign="top">
-
-```yaml
-name: Vaibhav Kandpal
-
-located_in: India
-
-institutions:
-  - IIT Roorkee Data Science & Artificial Intelligence (Online)
-  - GGSIPU · B.Tech Computer Science Engineering (2024–2028)
-
-focus:
-  - Real-Time Fraud Detection
-  - LLM Engineering
-  - Distributed Systems
-  - Backend Infrastructure
-  - Machine Learning
-
-currently:
-  building:
-    - Fraud Detection Pipeline
-    - Personalized JARVIS
-
-achievement:
-  - 🥇 Paytm Agent{a}thon Winner
-
-learning:
-  - Distributed Systems
-  - Event Driven Architecture
-  - MLOps
-  - High Performance Backend Engineering
-```
-
-</td>
-
-<td width="45%" valign="top">
-
-## building
-
-- [`Fraud Detection Pipeline`](https://github.com/Vaibhav20k/fraud-detection-pipeline)
-
-  Production-style event-driven fraud detection platform built with Go microservices, Kafka, PostgreSQL, Redis and ML-powered anomaly detection.
-
-- [`Personalized JARVIS`](https://github.com/Vaibhav20k/Personalized-Jarvis-)
-
-  AI desktop assistant featuring voice interaction, automation, memory, local LLM support and modular tooling.
-
----
-
-## overview
-
-- Building scalable AI systems where backend engineering meets machine learning.
-- Interested in Full Stack Development, AI Engineering, Distributed Systems and System Design.
-- 🥇 Winner — Paytm Agent{a}thon.
-- Every project is designed with production architecture in mind.
-- Portfolio: https://vaibhavos.indevs.in
-
-</td>
-
-</tr>
-</table>
-
----
-
-# work
-
-| Project | What | Stack |
-|----------|------|-------|
-| [Fraud Detection Pipeline](https://github.com/Vaibhav20k/fraud-detection-pipeline) | Real-time fraud detection platform processing streaming financial transactions using Kafka, Go microservices, PostgreSQL, Redis and Machine Learning anomaly detection. | Go • Kafka • PostgreSQL • Redis • Docker • Python • Scikit-Learn |
-| [Personalized JARVIS](https://github.com/Vaibhav20k/Personalized-Jarvis-) | Personal AI assistant supporting voice commands, memory, local LLMs, automation and modular tools. | Python • FastAPI • Ollama • OpenRouter • Speech Recognition |
-| [Portfolio](https://vaibhavos.indevs.in/) | Modern responsive developer portfolio showcasing projects, blogs and engineering work. | Next.js • TailwindCSS • TypeScript |
-| Quartz Blog *(Coming Soon)* | Technical articles on AI, backend engineering, distributed systems and machine learning. | Quartz • Markdown • GitHub Pages |
-
----
-
-# philosophy
-
-> *"Programs must be written for people to read, and only incidentally for machines to execute."*
-
-— **Harold Abelson**
-
----
-# live console
-
-<div align="center">
-
-```text
-┌────────────────────────────────────────────────────────────────────────────┐
-│                  FRAUD DETECTION COMMAND CENTER                            │
-├────────────────────────────────────────────────────────────────────────────┤
-│ System Status            ● ONLINE                                          │
-│ Event Streaming          Kafka Cluster Healthy                             │
-│ ML Engine                Monitoring Transactions                           │
-│ Database                 PostgreSQL Connected                              │
-│ Cache                    Redis Running                                     │
-│ Model                    Isolation Forest (Training)                       │
-│ CI/CD                    GitHub Actions Ready                              │
-│                                                                  LIVE      │
-├────────────────────────────────────────────────────────────────────────────┤
-│ Current Focus                                                      Status  │
-│ ✔ Building scalable backend systems                               ACTIVE  │
-│ ✔ Learning distributed systems                                    ACTIVE  │
-│ ✔ Training anomaly detection models                               ACTIVE  │
-│ ✔ Exploring MLOps                                                  ACTIVE  │
-└────────────────────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
----
-
-# stats
-
-<div align="center">
-
-<a href="https://github.com/Vaibhav20k">
-<img height="170em"
-alt="Vaibhav's GitHub stats"
-src="https://raw.githubusercontent.com/Vaibhav20k/Vaibhav20k/output/stats.svg"/>
-
-</a>
-
-<a href="https://github.com/Vaibhav20k">
-
-<img height="170em"
-alt="Vaibhav's most used languages"
-src="https://raw.githubusercontent.com/Vaibhav20k/Vaibhav20k/output/top-langs.svg"/>
-
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/Vaibhav20k">
-
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=Vaibhav20k&bg_color=0d0b14&color=F97316&line=fb923c&point=f5f5f5&area=true&area_color=fb923c&hide_border=true&custom_title=Contribution+Activity"
-width="95%"/>
-
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-
-<img
-src="https://github-profile-trophy.vercel.app/?username=Vaibhav20k&theme=algolia&no-frame=true&no-bg=true&column=7"
-width="100%"/>
-
-</a>
-
-</div>
-
----
-
-# contributions
-
-<div align="center">
-
-<picture>
-
-<source
-media="(prefers-color-scheme: dark)"
-srcset="https://raw.githubusercontent.com/Vaibhav20k/Vaibhav20k/output/github-contribution-grid-snake-dark.svg"/>
-
-<source
-media="(prefers-color-scheme: light)"
-srcset="https://raw.githubusercontent.com/Vaibhav20k/Vaibhav20k/output/github-contribution-grid-snake.svg"/>
-
-<img
-src="https://raw.githubusercontent.com/Vaibhav20k/Vaibhav20k/output/github-contribution-grid-snake-dark.svg"
-alt="GitHub contribution snake animation"
-width="100%"/>
-
-</picture>
-
-</div>
-
----
-# stack
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts"/>
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css"/>
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi"/>
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis"/>
-
-### DevOps
-
-<img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,nginx,vercel"/>
-
-### Data & ML
-
-<img src="https://skillicons.dev/icons?i=python"/>
-
-Scikit-Learn • Pandas • NumPy • SHAP • FAISS • Feature Engineering • ETL • DuckDB • Parquet • TimescaleDB • Model Monitoring • Distributed Systems
-
-</div>
-
----
+<img src="assets/stack.svg" width="100%" alt="Python, PyTorch, XGBoost, scikit-learn, FastAPI, Kafka, Redis, PostgreSQL, Docker, Go, C++, TypeScript, React">
 
 <details>
+<summary>The same, as text</summary>
 
-<summary>
-
-# 🚨 FRAUD ALERT • click to investigate
-
-</summary>
-
-<br/>
-
-<div align="center">
-
-## Current Risk Assessment
-
-| Service | Status |
-|----------|--------|
-| Kafka | 🟢 Healthy |
-| PostgreSQL | 🟢 Connected |
-| Redis | 🟢 Running |
-| Go Services | 🟢 Operational |
-| ML Pipeline | 🟡 Training |
-| Docker | 🟢 Running |
-
----
-
-### Active Investigations
-
-```text
-✔ Fraud Detection Pipeline
-✔ Personalized JARVIS
-✔ Quartz Technical Blog
-✔ AI Engineering
-✔ Distributed Systems
-✔ Backend Infrastructure
-```
-
----
-
-### Looking For
-
-```text
-Backend Engineering
-
-Artificial Intelligence
-
-Machine Learning
-
-Distributed Systems
-
-Open Source
-
-Internships
-
-Hackathons
-```
-
----
-
-> "The best way to predict the future is to invent it."
-
-— Alan Kay
-
-</div>
+- [DualSentry](https://github.com/Vaibhav20k/DualSentry-model): real-time payment fraud detection, 0.982 AUC-ROC, under 50 ms p95
+- [RCAI](https://github.com/Vaibhav20k/RCAI): root cause analysis agent, [download](https://github.com/Vaibhav20k/RCAI/releases/latest)
+- [Roomform](https://github.com/Vaibhav20k/RoomForm): LiDAR and ARCore room capture, accuracy not yet checked
+- [RACE](https://github.com/Vaibhav20k/RACE--Revenue-Adaptive-Control-Engine): failed payment recovery
+- [BehaviourIQ](https://github.com/Vaibhav20k/BehaviourIQ): graph anomaly detection that runs locally
+- [CommunityOS](https://github.com/Vaibhav20k/CommuneOS): Paytm GenAI winner (team)
+- [OrbitAir](https://github.com/Vaibhav20k/ORBIT-AIR): NASA Space Apps finalist
 
 </details>
 
----
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Vaibhav20k)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav-kandpal/)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-F97316?style=flat-square&logo=vercel&logoColor=white)](https://vaibhavos.indevs.in)
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vkpal2006@gmail.com)
-
-[![Blog](https://img.shields.io/badge/Quartz_Blog-111111?style=flat-square&logo=bookstack&logoColor=white)](https://vaibhavos.indevs.in)
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for stopping by! 🚀
-
-*"First make it work. Then make it right. Then make it fast."*
-
-</div>
-
-<!--
-If you're reading this, you're probably either:
-1. A recruiter 👀
-2. A fellow developer 🚀
-3. An AI agent parsing GitHub profiles 🤖
-
-Welcome! Feel free to explore my repositories.
--->
+If one of these problems is yours too, email me.
